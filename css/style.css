@@ -91,9 +91,21 @@ select {
 .header {
   display: flex;
   justify-content: space-between;
-  padding-top: 30px;
   align-items: center;
   font-weight: 600;
+  padding-top: 30px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+}
+.header {
+  border: 2px solid red;
+}
+
+.container {
+  border: 2px solid blue;
 }
 
 .header .nav {
@@ -271,6 +283,7 @@ nếu k muốn thì dùng li last child để xóa */
 }
 .course-item .thumb:hover {
   transform: scale(1.1);
+  filter: brightness(0.9);
 }
 .course-item .thumb-wrapper {
   display: block;
@@ -282,6 +295,7 @@ nếu k muốn thì dùng li last child để xóa */
   height: 100%;
   width: 100%;
   object-fit: cover;
+  transform: scale(1);
   transition: transform 0.4s ease;
 }
 
@@ -829,4 +843,91 @@ h1.heading {
   position: fixed;
   right: 24px;
   bottom: 40px;
+}
+
+/* -----------------LIST----------------- */
+:root {
+  --list-primary-color: #6b7280;
+}
+.list-body {
+  background: #f7f9fb;
+}
+.list-wrapper h1 {
+  font-weight: 700;
+  font-size: 50px;
+  text-align: center;
+}
+
+.list-wrapper li {
+  font-size: 20px;
+}
+
+.list-wrapper {
+  width: 50%;
+  margin: 0 auto;
+}
+
+.list-header {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin-top: 70px;
+  margin-bottom: 70px;
+}
+.search-input {
+  width: 100%;
+  border: 1px solid var(--list-primary-color);
+  border-radius: 10px;
+  font-size: 20px;
+  margin-top: 30px;
+}
+.list-header i {
+  position: absolute;
+  right: 20px;
+  bottom: 5px;
+  cursor: pointer;
+  color: var(--list-primary-color);
+}
+
+.lesson-list {
+  background: var(--white);
+  list-style: none;
+}
+.lesson-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.lesson-list li:last-child {
+  border-bottom: none;
+}
+
+.lesson-list li span:last-child {
+  color: var(--list-primary-color);
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+.chapter {
+  position: relative;
+  margin-bottom: 70px;
+}
+.chapter-title {
+  background: #f7f9fb;
+  position: sticky;
+  top: 0;
+  font-size: 27px;
+  color: blue;
+  font-weight: 600;
+  margin-bottom: 30px;
+  padding: 10px 24px;
+  border-bottom: 1px solid none;
+}
+.chapter i {
+  margin-right: 10px;
+  color: var(--list-primary-color);
 }
