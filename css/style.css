@@ -230,7 +230,6 @@ nếu k muốn thì dùng li last child để xóa */
 .menu a:hover {
   color: var(--secondary-color);
   left: 10px;
-  translate: 6px;
 }
 
 .main-content {
@@ -906,6 +905,7 @@ h1.heading {
   border-radius: 10px;
   font-size: 20px;
   margin-top: 30px;
+  padding-right: 50px;
 }
 .list-header i {
   position: absolute;
